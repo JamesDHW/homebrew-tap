@@ -1,6 +1,6 @@
 cask "digital-andon" do
-  version "0.2.14"
-  sha256 "b23de2995ea2030c22047bf8714c8b005cbaca68059dc77471b6e53a00bbefda"
+  version "0.3.0"
+  sha256 "63aae7278026bf0f5836d62b88c597f04284084a897425258dd6d546d0b8a1e1"
 
   url "https://github.com/JamesDHW/digital-andon/releases/download/v#{version}/Digital-Andon.dmg"
   name "Digital Andon"
